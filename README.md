@@ -1,8 +1,10 @@
 ## Hi there 👋
 
 -😄 Pronouns: He/Him
+-😅 Spoken Languages: Spanish(native), English
+-🤔 Programming Languages on learning process: Javascript/Typescript, Ruby, C#, 
 
-<p>Here is just a guy learning</p>
+<p>A young person learning how to think, design and code</p>
 
 
 <!--
