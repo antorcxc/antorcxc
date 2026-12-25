@@ -2,7 +2,7 @@
 
 -😄 Pronouns: He/Him
 <br>
--😅 Spoken Languages: Spanish(native), English
+-😅 Spoken Languages: Spanish(native), English (Favorite)
 <br>
 -🤔 Programming Languages on learning process: Javascript/Typescript, Ruby, C#, 
 
