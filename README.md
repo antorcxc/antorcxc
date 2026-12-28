@@ -31,11 +31,15 @@ ASP.NET Core + C# + Entity Framework Core (in learning process)
 
 Database
 <br>
+-SQLite
+<br>
 -MySQL
 <br>
 -PostgreSQL
 <br>
 -SQL Server
+<br>
+-MongoDB
 <br>
 
 Helpful Tools
@@ -47,6 +51,8 @@ Helpful Tools
 -GitHub Copilot
 <br>
 -IDE's (VSCode, Rider, Webstorm)
+<br>
+-DBMS (DBeaver Community, MongoDB Compass)
 <br>
 
 
