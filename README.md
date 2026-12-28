@@ -1,9 +1,53 @@
 ## Hi there 👋
 
 -😄 Pronouns: He/Him
+<br>
+-Interest: Videogames, Languages, Tech
+<br>
+-Spoken Languages: Spanish (Native Language), English (Favorite Language), Portuguese (Among my favorites but i still need to improve)
+<br>
+<p>Hello There</p>
+<br>
 
 
-<p>Hello</p>
+
+<h1> Stacks and Main Tools</h1>
+
+
+*Enterprise-Grade (AI assisted coding)
+<br>
+ASP.NET Core + C# + Entity Framework Core (in learning process)
+
+
+*Vibe-Coding (setup manually, strict rules and typing, strict testing included, manual git-flow )
+<br>
+-Express + Typescript (ESlint included) + Prisma + Zod + Vitest + Supertest
+<br>
+-Fastify + Typescript (ESlint included) + Prisma + Zod + Vitest + Supertest
+<br>
+-NestJS + Typescript (ESlint included/slightly modified) + Prisma + Zod + Vitest + Supertest + (Angular + Selenium Webdriver/Playwright) -> (Not used yet)
+<br>
+
+
+Database
+<br>
+-MySQL
+<br>
+-PostgreSQL
+<br>
+-SQL Server
+<br>
+
+Helpful Tools
+<br>
+-Git
+<br>
+-GitHub
+<br>
+-GitHub Copilot
+<br>
+-IDE's (VSCode, Rider, Webstorm)
+<br>
 
 
 <!--
