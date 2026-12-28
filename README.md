@@ -35,8 +35,6 @@ Database
 <br>
 -MySQL
 <br>
--PostgreSQL
-<br>
 -SQL Server
 <br>
 -MongoDB
