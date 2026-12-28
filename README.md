@@ -4,7 +4,7 @@
 <br>
 -📕Interest: Videogames, Languages, Tech
 <br>
--🎤Spoken Languages: Spanish (Native Language), English (Favorite Language), Portuguese (Among my favorites but i still need to improve)
+-🎤Spoken Languages: Spanish (Native Language), English (Favorite Language)
 <br>
 <p>Hello There, I'm just a young boy that is learning a bunch of abilities in a moment of history full of big changes</p>
 <br>
