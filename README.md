@@ -14,7 +14,7 @@
 <h1> Stacks and Main Tools</h1>
 
 
-*Enterprise-Grade (AI as an assistant under rules, structure is being or has been deeply studied)
+*Enterprise-Grade (AI as an assistant under rules, structure is being or has been deeply studied, git and core elements are done manually)
 <br>
 ASP.NET Core + C# + Entity Framework Core (in learning process)
 
